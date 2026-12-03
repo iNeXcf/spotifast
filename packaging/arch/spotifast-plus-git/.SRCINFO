@@ -1,6 +1,6 @@
 pkgbase = spotifast-plus-git
 	pkgdesc = Spotifast+ native Spotify client with direct type-ahead navigation
-	pkgver = 0.17.2.r1277.1086795
+	pkgver = 0.17.3.r1338.3fc835f
 	pkgrel = 1
 	url = https://github.com/iNeXcf/spotifast
 	arch = x86_64

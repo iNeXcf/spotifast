@@ -1,6 +1,6 @@
 # Maintainer: iNeXcf
 pkgname=spotifast-plus-git
-pkgver=0.17.2.r1277.1086795
+pkgver=0.17.3.r1338.3fc835f
 pkgrel=1
 pkgdesc="Spotifast+ native Spotify client with direct type-ahead navigation"
 arch=('x86_64' 'aarch64')
